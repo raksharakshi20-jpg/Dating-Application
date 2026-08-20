@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Discover</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">Discover People</div>
+
+<div class="card-container">
+
+<div class="profile-card">
+
+<img id="profileImage" src="">
+
+<h3 id="profileName"></h3>
+
+<p id="profileBio"></p>
+
+<div class="actions">
+
+<button onclick="previousProfile()">⬅ Previous</button>
+
+<button class="pass" onclick="nextProfile()">Pass ❌</button>
+
+<button class="like" onclick="showMatch()">Like ❤️</button>
+
+<button onclick="nextProfile()">Next ➡</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="matchPopup" class="match-popup">
+❤️ It's a Match!
+<br>
+<a href="chat.html">Start Chat</a>
+</div>
+
+<div class="navbar">
+<a href="home.html">🏠</a>
+<a href="chat.html">💬</a>
+<a href="profile.html">👤</a>
+</div>
+
+<script>
+
+/* Get gender from login page */
+let userGender = localStorage.getItem("gender");
+
+/* Male profiles */
+let maleProfiles = [
+{name:"Ryan, 25", bio:"Gym lover 💪", image:"https://i.pravatar.cc/400?img=11"},
+{name:"Daniel, 27", bio:"Music producer 🎵", image:"https://i.pravatar.cc/400?img=13"},
+{name:"Alex, 24", bio:"Travel addict ✈", image:"https://i.pravatar.cc/400?img=16"}
+];
+
+/* Female profiles */
+let femaleProfiles = [
+{name:"Anna, 23", bio:"Loves music 🎶", image:"https://i.pravatar.cc/400?img=12"},
+{name:"Sophia, 25", bio:"Coffee lover ☕", image:"https://i.pravatar.cc/400?img=15"},
+{name:"Emma, 22", bio:"Fitness enthusiast 💪", image:"https://i.pravatar.cc/400?img=20"}
+];
+
+/* Decide which profiles to show */
+
+let profiles;
+
+if(userGender === "Male"){
+profiles = femaleProfiles;
+}else{
+profiles = maleProfiles;
+}
+
+let currentProfile = 0;
+
+function showProfile(){
+
+document.getElementById("profileName").innerText = profiles[currentProfile].name;
+document.getElementById("profileBio").innerText = profiles[currentProfile].bio;
+document.getElementById("profileImage").src = profiles[currentProfile].image;
+
+}
+
+function nextProfile(){
+
+currentProfile++;
+
+if(currentProfile >= profiles.length){
+currentProfile = 0;
+}
+
+showProfile();
+
+}
+
+function previousProfile(){
+
+currentProfile--;
+
+if(currentProfile < 0){
+currentProfile = profiles.length - 1;
+}
+
+showProfile();
+
+}
+
+function showMatch(){
+
+document.getElementById("matchPopup").style.display="block";
+
+}
+
+/* Load first profile */
+
+window.onload = showProfile;
+
+</script>
+
+</body>
+</html>

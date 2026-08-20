@@ -1,0 +1,350 @@
+/* General */
+
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:linear-gradient(135deg,#2b0000,#4b0000,#1a0000);
+color:white;
+min-height:100vh;
+}
+
+/* Header */
+
+.header{
+text-align:center;
+padding:20px;
+font-size:26px;
+font-weight:600;
+color:#ff4d4d;
+}
+
+/* Card container */
+
+.card-container{
+display:flex;
+justify-content:center;
+align-items:center;
+margin-top:30px;
+}
+
+/* Profile Card */
+
+.profile-card{
+width:320px;
+border-radius:20px;
+overflow:hidden;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+text-align:center;
+transition:0.3s;
+}
+
+.profile-card:hover{
+transform:translateY(-6px);
+}
+
+.profile-card img{
+width:100%;
+height:360px;
+object-fit:cover;
+}
+
+.profile-card h3{
+margin:10px;
+font-size:22px;
+}
+
+.profile-card p{
+color:#ccc;
+margin-bottom:15px;
+}
+
+/* Action buttons */
+
+.actions{
+display:flex;
+justify-content:center;
+gap:20px;
+padding-bottom:20px;
+}
+
+.actions button{
+border:none;
+padding:10px 18px;
+border-radius:25px;
+cursor:pointer;
+font-size:14px;
+}
+
+.like{
+background:#ff4d4d;
+color:white;
+}
+
+.pass{
+background:#2a2a2a;
+color:white;
+}
+
+/* Bottom navbar */
+
+.navbar{
+position:fixed;
+bottom:0;
+width:100%;
+background:rgba(0,0,0,0.7);
+display:flex;
+justify-content:space-around;
+padding:15px;
+}
+
+.navbar a{
+text-decoration:none;
+color:white;
+font-size:22px;
+}
+
+.navbar a:hover{
+color:#ff4d4d;
+}
+
+/* Login Page */
+
+.login-box{
+width:350px;
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+margin:auto;
+margin-top:120px;
+}
+
+.logo{
+font-family:'Pacifico', cursive;
+font-size:50px;
+color:#ff4d4d;
+margin-bottom:10px;
+}
+
+.login-box form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.login-box input,
+.login-box select{
+padding:10px;
+border:none;
+border-radius:10px;
+background:#2a2a2a;
+color:white;
+}
+
+.login-box button{
+background:#ff4d4d;
+border:none;
+padding:12px;
+border-radius:20px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.login-box button:hover{
+transform:scale(1.05);
+}
+
+/* Logo section */
+
+.logo-area{
+text-align:center;
+margin-bottom:25px;
+}
+
+.heart-line{
+font-size:28px;
+color:#ff6b6b;
+margin-bottom:10px;
+letter-spacing:10px;
+}
+
+/* SOULSYNC text */
+
+.logo-text{
+font-size:42px;
+letter-spacing:6px;
+font-weight:600;
+color:#ff6b6b;
+margin:0;
+}
+
+/* Tagline */
+
+.tagline{
+font-size:14px;
+color:#ccc;
+margin-top:6px;
+letter-spacing:2px;
+}
+
+/* Interests Page */
+
+.interest-box{
+width:360px;
+margin:80px auto;
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+.interest-box h2{
+color:#ff4d4d;
+}
+
+.interest-list{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin:20px 0;
+}
+
+.interest-list label{
+background:#2a2a2a;
+padding:10px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.interest-box button{
+background:#ff4d4d;
+border:none;
+padding:12px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+}
+
+/* Chat */
+
+.chat-wrapper{
+width:350px;
+margin:80px auto;
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:15px;
+}
+
+.chat-title{
+text-align:center;
+color:#ff4d4d;
+}
+
+.chat-box{
+height:350px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+padding:10px;
+}
+
+.message{
+padding:10px 15px;
+border-radius:15px;
+max-width:70%;
+font-size:14px;
+}
+
+.me{
+background:#ff4d4d;
+align-self:flex-end;
+}
+
+.other{
+background:#2a2a2a;
+align-self:flex-start;
+}
+
+.chat-input-area{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.chat-input-area input{
+flex:1;
+padding:10px;
+border:none;
+border-radius:10px;
+background:#2a2a2a;
+color:white;
+}
+
+.chat-input-area button{
+background:#ff4d4d;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+/* Profile Page */
+
+.profile-container{
+width:320px;
+margin:80px auto;
+text-align:center;
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:20px;
+}
+
+.profile-pic{
+width:120px;
+height:120px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+.bio{
+color:#ddd;
+margin:10px 0;
+}
+
+.interests span{
+background:#ff4d4d;
+padding:6px 12px;
+border-radius:15px;
+margin:4px;
+display:inline-block;
+font-size:13px;
+}
+
+/* Match Popup */
+
+.match-popup{
+display:none;
+position:fixed;
+top:40%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#ff4d4d;
+padding:30px;
+border-radius:20px;
+text-align:center;
+font-size:22px;
+}
+
+.match-popup a{
+display:block;
+margin-top:10px;
+color:white;
+text-decoration:none;
+font-size:16px;
+}
